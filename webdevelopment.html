@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services — VitoHub</title>
+  
+<!-- Main Template CSS -->
+<link rel="stylesheet" href="css/dev.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+ 
+</head>
+<body>
+
+<div id="pageProgress"></div>
+<div class="cursor-dot"  id="cDot"></div>
+<div class="cursor-ring" id="cRing"></div>
+
+<a href="https://wa.me/255678665780" class="float-wa" target="_blank">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section class="hero" id="heroSec">
+  <canvas id="particleCanvas"></canvas>
+  <div class="orb orb1" id="orb1"></div>
+  <div class="orb orb2" id="orb2"></div>
+  <div class="orb orb3" id="orb3"></div>
+
+  <div class="container">
+    <div class="hero-row">
+
+      <div class="hero-col7">
+        <div class="hero-badge"><i class="fa-solid fa-code"></i> Digital Services</div>
+        <h1>
+          We Build Digital <br/>
+          <span class="accent"><div class="typed-wrap" id="typedEl"></div>
+          <span class="typed-cursor"></span>
+        </span><br>
+          That Grow Your Business
+        </h1>
+        <p class="hero-sub">From custom websites and powerful web systems to stunning graphic design and AI platforms — VitoHub delivers professional digital services for Tanzanian businesses at affordable TZS pricing.</p>
+        <div class="hero-actions">
+          <a href="#servicesSec" class="btn-orange">Explore Services</a>
+          <a href="https://wa.me/255678665780" class="btn-wa">
+            <span class="wa-dot"></span>
+            <i class="fa-brands fa-whatsapp"></i> Get a Free Quote
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-col5">
+        <div class="hero-card">
+          <div class="hero-card-label">What We Build</div>
+          <div class="hsi">
+            <div class="hsi-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <div><strong>Website Development</strong><span>Business, portfolio &amp; e-commerce sites</span></div>
+          </div>
+          <div class="hsi">
+            <div class="hsi-icon"><i class="fa-solid fa-code"></i></div>
+            <div><strong>System Development</strong><span>Custom web apps &amp; management systems</span></div>
+          </div>
+          <div class="hsi">
+            <div class="hsi-icon"><i class="fa-solid fa-palette"></i></div>
+            <div><strong>Graphic Design</strong><span>Logos, branding &amp; marketing materials</span></div>
+          </div>
+          <div class="hsi">
+            <div class="hsi-icon"><i class="fa-solid fa-robot"></i></div>
+            <div><strong>AI Platform</strong><span>Smart AI tools for your business</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-stats">
+      <div class="hs-item"><strong>50+</strong><span>Projects Delivered</span></div>
+      <div class="hs-item"><strong>100%</strong><span>Client Satisfaction</span></div>
+      <div class="hs-item"><strong>TZS</strong><span>Local Currency</span></div>
+      <div class="hs-item"><strong>24/7</strong><span>WhatsApp Support</span></div>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <div class="s-mouse"><div class="s-wheel"></div></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ═══════════════ TICKER ═══════════════ -->
+<div class="ticker-wrap">
+  <div class="ticker-track" id="tickerTrack">
+    <!-- items duplicated in JS -->
+  </div>
+</div>
+
+<!-- ═══════════════ SERVICES ═══════════════ -->
+<section class="services-sec" id="servicesSec">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">Our Services</div>
+      <h2>Everything Your Business Needs Online</h2>
+      <p>Professional digital services built for Tanzania — fast delivery, fair TZS pricing and full support via WhatsApp.</p>
+    </div>
+    <div class="sv-grid">
+
+      <div class="sv-card reveal d1">
+        <div class="sv-num">01</div>
+        <div class="sv-ico ico-b"><i class="fa-solid fa-laptop-code"></i></div>
+        <h3>Website Development</h3>
+        <p>Professional, fast-loading websites that represent your brand online. From simple business pages to full e-commerce stores — designed to convert visitors into customers.</p>
+        <div class="sv-tags">
+          <span class="sv-tag">Business Sites</span><span class="sv-tag">E-Commerce</span>
+          <span class="sv-tag">WordPress</span><span class="sv-tag">Landing Pages</span>
+        </div>
+        <a href="https://wa.me/255678665780?text=I'm interested in Website Development" class="sv-link">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="sv-card reveal d2">
+        <div class="sv-num">02</div>
+        <div class="sv-ico ico-o"><i class="fa-solid fa-code"></i></div>
+        <h3>System Development</h3>
+        <p>Custom software systems built to automate and manage your business operations. Inventory, school systems, HR portals — we build exactly what you need.</p>
+        <div class="sv-tags">
+          <span class="sv-tag">Inventory</span><span class="sv-tag">School Portals</span>
+          <span class="sv-tag">HR Systems</span><span class="sv-tag">POS</span>
+        </div>
+        <a href="https://wa.me/255678665780?text=I'm interested in System Development" class="sv-link">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="sv-card reveal d3">
+        <div class="sv-num">03</div>
+        <div class="sv-ico ico-p"><i class="fa-solid fa-palette"></i></div>
+        <h3>Graphic Design</h3>
+        <p>Stand out with professional visual identity. Logos, business cards, flyers, social media graphics and full brand identity packages that make your business memorable.</p>
+        <div class="sv-tags">
+          <span class="sv-tag">Logo Design</span><span class="sv-tag">Brand Identity</span>
+          <span class="sv-tag">Social Media</span><span class="sv-tag">Print</span>
+        </div>
+        <a href="https://wa.me/255678665780?text=I'm interested in Graphic Design" class="sv-link">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="sv-card reveal d1">
+        <div class="sv-num">04</div>
+        <div class="sv-ico ico-g"><i class="fa-solid fa-robot"></i></div>
+        <h3>AI Platform</h3>
+        <p>Bring AI to your business. We build AI-powered chatbots, automation tools and smart dashboards that save time and improve customer experience.</p>
+        <div class="sv-tags">
+          <span class="sv-tag">AI Chatbots</span><span class="sv-tag">Automation</span>
+          <span class="sv-tag">Dashboards</span><span class="sv-tag">Data Analysis</span>
+        </div>
+        <a href="https://wa.me/255678665780?text=I'm interested in AI Platform" class="sv-link">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="sv-card reveal d2">
+        <div class="sv-num">05</div>
+        <div class="sv-ico ico-b"><i class="fa-solid fa-server"></i></div>
+        <h3>Web Hosting &amp; Domains</h3>
+        <p>Reliable shared hosting, reseller hosting and domain registration — all in TZS with M-Pesa. Every plan includes free SSL, cPanel and 24/7 WhatsApp support.</p>
+        <div class="sv-tags">
+          <span class="sv-tag">Shared Hosting</span><span class="sv-tag">Reseller</span>
+          <span class="sv-tag">Domains</span><span class="sv-tag">SSL</span>
+        </div>
+        <a href="shared-hosting.html" class="sv-link">View Plans <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="sv-card reveal d3">
+        <div class="sv-num">06</div>
+        <div class="sv-ico ico-o"><i class="fa-solid fa-bullhorn"></i></div>
+        <h3>Digital Marketing</h3>
+        <p>Get your business found online. Google Business setup, social media profiles and basic SEO so customers find you when searching for your services.</p>
+        <div class="sv-tags">
+          <span class="sv-tag">Google Business</span><span class="sv-tag">SEO</span>
+          <span class="sv-tag">Social Media</span><span class="sv-tag">Content</span>
+        </div>
+        <a href="https://wa.me/255678665780?text=I'm interested in Digital Marketing" class="sv-link">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ COUNTERS ═══════════════ -->
+<section class="counter-sec" id="counterSec">
+  <div class="container">
+    <div class="c-grid">
+      <div class="c-item reveal-scale d1">
+        <div class="c-num"><span class="countUp" data-to="50">0</span><span class="c-suf">+</span></div>
+        <div class="c-lbl">Projects Delivered</div>
+      </div>
+      <div class="c-item reveal-scale d2">
+        <div class="c-num"><span class="countUp" data-to="100">0</span><span class="c-suf">%</span></div>
+        <div class="c-lbl">Client Satisfaction</div>
+      </div>
+      <div class="c-item reveal-scale d3">
+        <div class="c-num"><span class="countUp" data-to="7">0</span><span class="c-suf">days</span></div>
+        <div class="c-lbl">Avg. Delivery Time</div>
+      </div>
+      <div class="c-item reveal-scale d4">
+        <div class="c-num"><span class="countUp" data-to="500">0</span><span class="c-suf">+</span></div>
+        <div class="c-lbl">Happy Customers</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ PROCESS ═══════════════ -->
+<section class="process-sec">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">How We Work</div>
+      <h2>Our Simple 5-Step Process</h2>
+      <p>From first contact to final delivery — a clear and transparent process with you involved at every step.</p>
+    </div>
+    <div class="p-grid" id="pGrid">
+      <div class="p-line"><div class="p-line-fill" id="pFill"></div></div>
+      <div class="p-step reveal d1"><div class="p-num">01</div><h5>Discovery</h5><p>We discuss your project needs, goals and timeline via WhatsApp or phone.</p></div>
+      <div class="p-step reveal d2"><div class="p-num">02</div><h5>Proposal</h5><p>We send a clear TZS quote with scope, timeline and payment terms.</p></div>
+      <div class="p-step reveal d3"><div class="p-num">03</div><h5>Design</h5><p>We create mockups for your approval before development starts.</p></div>
+      <div class="p-step reveal d4"><div class="p-num">04</div><h5>Development</h5><p>We build your project with regular updates so you always know the progress.</p></div>
+      <div class="p-step reveal d5"><div class="p-num">05</div><h5>Launch &amp; Support</h5><p>We deploy and provide ongoing WhatsApp support after launch.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ WHY ═══════════════ -->
+<section class="why-sec">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">Why VitoHub</div>
+      <h2 style="color:#fff">Why Tanzanian Businesses Choose Us</h2>
+      <p style="color:rgba(255,255,255,.6)">We are not just another tech company — we are a local team that understands your market.</p>
+    </div>
+    <div class="w-grid">
+      <div class="w-card reveal d1"><div class="w-ico"><i class="fa-solid fa-flag"></i></div><h5>Tanzania Based Team</h5><p>Our entire team is based in Tanzania. We understand the local market, needs and business challenges better than any foreign provider.</p></div>
+      <div class="w-card reveal d2"><div class="w-ico"><i class="fa-solid fa-coins"></i></div><h5>Transparent TZS Pricing</h5><p>All quotes in TZS with no hidden charges. Pay via M-Pesa, Tigo or Airtel. No dollar conversion, no bank complications.</p></div>
+      <div class="w-card reveal d3"><div class="w-ico"><i class="fa-solid fa-bolt"></i></div><h5>Fast Delivery</h5><p>Most websites delivered in 3–7 days. Custom systems with agreed milestones so your project never gets delayed without reason.</p></div>
+      <div class="w-card reveal d1"><div class="w-ico"><i class="fa-brands fa-whatsapp"></i></div><h5>WhatsApp Communication</h5><p>We communicate via WhatsApp in English and Kiswahili. No confusing email threads — just direct and fast communication.</p></div>
+      <div class="w-card reveal d2"><div class="w-ico"><i class="fa-solid fa-shield-halved"></i></div><h5>Quality Guaranteed</h5><p>We do not hand over any project until you are 100% satisfied. Revisions included and we stay with you after launch.</p></div>
+      <div class="w-card reveal d3"><div class="w-ico"><i class="fa-solid fa-graduation-cap"></i></div><h5>Training Included</h5><p>Every project comes with a free training session so you can manage it yourself without needing us every time.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ PORTFOLIO ═══════════════ -->
+<section class="port-sec">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">Our Work</div>
+      <h2>Projects We Have Delivered</h2>
+      <p>A sample of digital solutions we have built for businesses across Tanzania.</p>
+    </div>
+
+    <div class="port-grid">
+
+    
+    <div class="port-card reveal d1"
+     data-type="Graphic design showcase"
+     data-title="Showcase Graphics design"
+     data-desc="Full design of various customer content."
+     data-imgs='["🛒","👗","📦"]'
+     data-colors='["t-blue","t-blue","t-navy"]'>
+  <div class="port-thumb t-blue">🛒
+    <div class="port-overlay"><span>View Project →</span></div>
+    <div class="port-img-count">3 images</div>
+  </div>
+  <div class="port-body">
+    <div class="port-type">Showcase Graphics design </div>
+    <h4>Graphic design showcase</h4>
+    <p>Full design of various customer content.</p>
+  </div>
+</div>
+
+<div class="port-card reveal d2"
+     data-type="System Development"
+     data-title="School Management System"
+     data-desc="Complete school system with student registration, fee tracking, exam results and parent portal built for a private school in Arusha."
+     data-imgs='["🏫","📋","📊"]'
+     data-colors='["t-orange","t-orange","t-teal"]'>
+  <div class="port-thumb t-orange">🏫
+    <div class="port-overlay"><span>View Project →</span></div>
+    <div class="port-img-count">3 images</div>
+  </div>
+  <div class="port-body">
+    <div class="port-type">System Development</div>
+    <h4>School Management System</h4>
+    <p>Student registration, fee tracking, exam results and parent portal for a private school in Arusha.</p>
+  </div>
+</div>
+
+<div class="port-card reveal d3"
+     data-type="Brand Identity"
+     data-title="Restaurant Branding Package"
+     data-desc="Full brand identity including logo, menu design, social media templates and business cards for a new restaurant in Mwanza."
+     data-imgs='["🎨","🍽️","📱"]'
+     data-colors='["t-purple","t-purple","t-orange"]'>
+  <div class="port-thumb t-purple">🎨
+    <div class="port-overlay"><span>View Project →</span></div>
+    <div class="port-img-count">3 images</div>
+  </div>
+  <div class="port-body">
+    <div class="port-type">Brand Identity</div>
+    <h4>Restaurant Branding Package</h4>
+    <p>Logo, menu design, social media templates and business cards for a restaurant in Mwanza.</p>
+  </div>
+</div>
+
+<div class="port-card reveal d1"
+     data-type="AI Platform"
+     data-title="Customer Service Chatbot"
+     data-desc="AI-powered WhatsApp chatbot that handles customer inquiries, booking requests and FAQs automatically for a travel agency in Zanzibar."
+     data-imgs='["🤖","💬","📅"]'
+     data-colors='["t-green","t-green","t-teal"]'>
+  <div class="port-thumb t-green">🤖
+    <div class="port-overlay"><span>View Project →</span></div>
+    <div class="port-img-count">3 images</div>
+  </div>
+  <div class="port-body">
+    <div class="port-type">AI Platform</div>
+    <h4>Customer Service Chatbot</h4>
+    <p>AI WhatsApp chatbot handling inquiries and bookings for a travel agency in Zanzibar.</p>
+  </div>
+</div>
+
+<div class="port-card reveal d2"
+     data-type="System Development"
+     data-title="Inventory Management System"
+     data-desc="Real-time stock management system with barcode scanning, low-stock alerts and sales reports for a wholesale distributor in Dodoma."
+     data-imgs='["📦","📊","🔍"]'
+     data-colors='["t-navy","t-navy","t-blue"]'>
+  <div class="port-thumb t-navy">📦
+    <div class="port-overlay"><span>View Project →</span></div>
+    <div class="port-img-count">3 images</div>
+  </div>
+  <div class="port-body">
+    <div class="port-type">System Development</div>
+    <h4>Inventory Management System</h4>
+    <p>Real-time stock management with barcode scanning for a wholesale distributor in Dodoma.</p>
+  </div>
+</div>
+
+<div class="port-card reveal d3"
+     data-type="Website Development"
+     data-title="Hotel Booking Website"
+     data-desc="Professional hotel website with room listings, online booking form, photo gallery and Google Maps integration for a lodge in Moshi."
+     data-imgs='["🏨","🛏️","📍"]'
+     data-colors='["t-teal","t-teal","t-green"]'>
+  <div class="port-thumb t-teal">🏨
+    <div class="port-overlay"><span>View Project →</span></div>
+    <div class="port-img-count">3 images</div>
+  </div>
+  <div class="port-body">
+    <div class="port-type">Website Development</div>
+    <h4>Hotel Booking Website</h4>
+    <p>Room listings, booking form, gallery and Google Maps integration for a lodge in Moshi.</p>
+  </div>
+</div>
+</div>
+  </div>
+</section>
+
+<!-- ═══════════════ PRICING ═══════════════ -->
+<section class="price-sec">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">Pricing</div>
+      <h2>Project Pricing Guide</h2>
+      <p>Transparent starting prices in TZS. Final quote depends on your specific requirements.</p>
+    </div>
+    <div class="pr-grid">
+
+      <div class="pr-card reveal d1">
+        <div class="pr-ico"><i class="fa-solid fa-laptop-code"></i></div>
+        <h3>Website Development</h3>
+        <p class="pr-sub">Business, portfolio and e-commerce websites</p>
+        <div class="pr-from">Starting from</div>
+        <div class="pr-amt">TZS 400,000</div>
+        <p class="pr-note">Final price depends on pages and features</p>
+        <hr class="pr-div"/>
+        <ul class="pr-feats">
+          <li><i class="fa-solid fa-circle-check"></i> Up to 5 pages included</li>
+          <li><i class="fa-solid fa-circle-check"></i> Mobile responsive design</li>
+          <li><i class="fa-solid fa-circle-check"></i> Contact form &amp; Google Maps</li>
+          <li><i class="fa-solid fa-circle-check"></i> Free SSL &amp; hosting setup</li>
+          <li><i class="fa-solid fa-circle-check"></i> Delivered in 3–7 days</li>
+          <li><i class="fa-solid fa-circle-check"></i> Free training included</li>
+        </ul>
+        <a href="https://wa.me/255678665780?text=I want a quote for Website Development" class="pr-btn pr-out">Get a Quote</a>
+      </div>
+
+      <div class="pr-card feat reveal d2">
+        <div class="pr-feat-badge"><i class="fa-solid fa-star"></i> Most Requested</div>
+        <div class="pr-ico"><i class="fa-solid fa-code"></i></div>
+        <h3>System Development</h3>
+        <p class="pr-sub">Custom web applications and management systems</p>
+        <div class="pr-from">Starting from</div>
+        <div class="pr-amt">TZS 800,000</div>
+        <p class="pr-note">Priced per module — pay as you build</p>
+        <hr class="pr-div"/>
+        <ul class="pr-feats">
+          <li><i class="fa-solid fa-circle-check"></i> Custom built to your needs</li>
+          <li><i class="fa-solid fa-circle-check"></i> User login &amp; permissions</li>
+          <li><i class="fa-solid fa-circle-check"></i> Reports &amp; data export</li>
+          <li><i class="fa-solid fa-circle-check"></i> Mobile &amp; desktop access</li>
+          <li><i class="fa-solid fa-circle-check"></i> Full training &amp; documentation</li>
+          <li><i class="fa-solid fa-circle-check"></i> 3-month post-launch support</li>
+        </ul>
+        <a href="https://wa.me/255678665780?text=I want a quote for System Development" class="pr-btn pr-sol">Get a Quote</a>
+      </div>
+
+      <div class="pr-card reveal d3">
+        <div class="pr-ico"><i class="fa-solid fa-palette"></i></div>
+        <h3>Design  </h3>
+        <p class="pr-sub">Graphic design packages </p>
+        <div class="pr-from">Design starting from</div>
+        <div class="pr-amt">TZS 20,000</div>
+        <p class="pr-note">This could be quoted per project scope</p>
+        <hr class="pr-div"/>
+        <ul class="pr-feats">
+          <li><i class="fa-solid fa-circle-check"></i> Logo design </li>
+          <li><i class="fa-solid fa-circle-check"></i> Full brand identity available</li>
+          <li><i class="fa-solid fa-circle-check"></i> Social media graphics pack</li>
+          <li><i class="fa-solid fa-circle-check"></i> Business card,posters and Flayers</li>
+          <li><i class="fa-solid fa-circle-check"></i> company profile and Book cover </li>
+          <li><i class="fa-solid fa-circle-check"></i> Audio lylic and Cover </li>
+          <li><i class="fa-solid fa-circle-check"></i> Motion graphics and Bunners </li>
+          <li><i class="fa-solid fa-circle-check"></i> Unlimited revisions on design</li>
+        </ul>
+        <a href="https://wa.me/255678665780?text=I want a quote for Design or AI Services" class="pr-btn pr-out">Get a Quote</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CTA ═══════════════ -->
+<section class="cta-sec">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <h2>Ready to Start Your Project?</h2>
+      <p>Contact us on WhatsApp and get a free consultation and quote in TZS within 24 hours — no commitment required.</p>
+      <div class="cta-btns">
+        <a href="https://wa.me/255678665780?text=I want to discuss a project with VitoHubb" class="cta-wa">
+          <i class="fa-brands fa-whatsapp"></i> Start on WhatsApp
+        </a>
+        <a href="about-us.html" class="cta-wh">Learn About Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ════ LIGHTBOX MODAL ════ -->
+<div class="lb-overlay" id="lbOverlay" role="dialog" aria-modal="true">
+  <div class="lb-modal" id="lbModal">
+
+    <button class="lb-close" id="lbClose" aria-label="Close">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <div class="lb-viewer" id="lbViewer">
+      <!-- images injected by JS -->
+      <button class="lb-arrow lb-prev" id="lbPrev" aria-label="Previous">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <button class="lb-arrow lb-next" id="lbNext" aria-label="Next">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+      <div class="lb-dots" id="lbDots"></div>
+      <div class="lb-keys">
+        <span class="lb-key">←</span>
+        <span class="lb-key">→</span>
+        <span class="lb-key">ESC</span>
+      </div>
+    </div>
+
+    <!-- thumbnail strip -->
+    <div class="lb-thumbs" id="lbThumbs"></div>
+
+    <!-- info -->
+    <div class="lb-info">
+      <div class="lb-meta">
+        <div class="lb-type"  id="lbType"></div>
+        <div class="lb-title" id="lbTitle"></div>
+        <div class="lb-desc"  id="lbDesc"></div>
+      </div>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px;">
+        <div class="lb-counter" id="lbCounter"></div>
+        <a href="https://wa.me/255678665780" class="lb-cta" id="lbCta">
+          <i class="fa-brands fa-whatsapp"></i> Discuss Project
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════ JS ═══════════════ -->
+<script>
+/* ─── PAGE PROGRESS ─── */
+window.addEventListener('scroll', () => {
+  const p = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
+  document.getElementById('pageProgress').style.width = p + '%';
+});
+
+/* ─── CUSTOM CURSOR ─── */
+const dot = document.getElementById('cDot');
+const ring = document.getElementById('cRing');
+let mx = 0, my = 0, rx = 0, ry = 0;
+document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; dot.style.transform = `translate(${mx-4}px,${my-4}px)`; });
+(function animRing(){
+  rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+  ring.style.transform = `translate(${rx-19}px,${ry-19}px)`;
+  requestAnimationFrame(animRing);
+})();
+document.querySelectorAll('a,button,.sv-card,.w-card,.port-card,.pr-card').forEach(el => {
+  el.addEventListener('mouseenter', () => ring.classList.add('hovered'));
+  el.addEventListener('mouseleave', () => ring.classList.remove('hovered'));
+});
+
+/* ─── PARALLAX ORBS (mouse) ─── */
+document.addEventListener('mousemove', e => {
+  const x = (e.clientX / innerWidth  - .5) * 30;
+  const y = (e.clientY / innerHeight - .5) * 30;
+  document.getElementById('orb1').style.transform = `translate(${x*.8}px,${y*.8}px)`;
+  document.getElementById('orb2').style.transform = `translate(${-x*.5}px,${-y*.5}px)`;
+  document.getElementById('orb3').style.transform = `translate(${x*.3}px,${y*.3}px)`;
+});
+
+/* ─── HERO SCROLL PARALLAX ─── */
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  const hero = document.getElementById('heroSec');
+  if(y < hero.offsetHeight) {
+    hero.style.backgroundPositionY = (y * 0.35) + 'px';
+    document.querySelector('.scroll-hint').style.opacity = 1 - y / 250;
+  }
+});
+
+/* ─── PARTICLE CANVAS ─── */
+const cv = document.getElementById('particleCanvas');
+const cx = cv.getContext('2d');
+function rsz(){ cv.width = cv.parentElement.offsetWidth; cv.height = cv.parentElement.offsetHeight; }
+rsz(); window.addEventListener('resize', rsz);
+
+class Dot {
+  constructor(){this.r();}
+  r(){
+    this.x = Math.random()*cv.width; this.y = Math.random()*cv.height;
+    this.s = Math.random()*1.8+.4;
+    this.vx = (Math.random()-.5)*.35; this.vy = (Math.random()-.5)*.35;
+    this.a = Math.random()*.35+.08;
+  }
+  step(){
+    this.x+=this.vx; this.y+=this.vy;
+    if(this.x<0||this.x>cv.width||this.y<0||this.y>cv.height) this.r();
+  }
+  draw(){
+    cx.beginPath(); cx.arc(this.x,this.y,this.s,0,Math.PI*2);
+    cx.fillStyle=`rgba(255,255,255,${this.a})`; cx.fill();
+  }
+}
+const dots = Array.from({length:90},()=>new Dot());
+function frame(){
+  cx.clearRect(0,0,cv.width,cv.height);
+  dots.forEach(d=>{d.step();d.draw();});
+  for(let i=0;i<dots.length;i++) for(let j=i+1;j<dots.length;j++){
+    const dx=dots[i].x-dots[j].x, dy=dots[i].y-dots[j].y;
+    const dist=Math.hypot(dx,dy);
+    if(dist<110){
+      cx.beginPath(); cx.moveTo(dots[i].x,dots[i].y); cx.lineTo(dots[j].x,dots[j].y);
+      cx.strokeStyle=`rgba(255,255,255,${.07*(1-dist/110)})`; cx.lineWidth=.5; cx.stroke();
+    }
+  }
+  requestAnimationFrame(frame);
+}
+frame();
+
+/* ─── TYPING EFFECT ─── */
+const words = ['Solutions','Websites','Systems','Brands','Platforms'];
+let wi=0, ci=0, del=false;
+const tel = document.getElementById('typedEl');
+function tick(){
+  const w = words[wi];
+  tel.textContent = del ? w.slice(0,ci--) : w.slice(0,ci++);
+  let t = del ? 55 : 95;
+  if(!del && ci===w.length+1){ t=1900; del=true; }
+  else if(del && ci===-1){ del=false; ci=0; wi=(wi+1)%words.length; t=380; }
+  setTimeout(tick,t);
+}
+tick();
+
+/* ─── SCROLL REVEAL ─── */
+const ro = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right,.reveal-scale').forEach(el => ro.observe(el));
+
+/* ─── COUNTER ANIMATION ─── */
+let counted = false;
+const co = new IntersectionObserver(entries => {
+  if(!counted && entries[0].isIntersecting){
+    counted = true;
+    document.querySelectorAll('.countUp').forEach(el => {
+      const target = +el.dataset.to, dur = 1800;
+      const step = target / (dur/16);
+      let cur = 0;
+      const go = () => {
+        cur = Math.min(cur+step, target);
+        el.textContent = Math.floor(cur);
+        if(cur < target) requestAnimationFrame(go);
+      };
+      go();
+    });
+    co.disconnect();
+  }
+}, { threshold: 0.3 });
+co.observe(document.getElementById('counterSec'));
+
+/* ─── PROCESS LINE ─── */
+let pDone = false;
+const po = new IntersectionObserver(entries => {
+  if(!pDone && entries[0].isIntersecting){
+    pDone = true;
+    document.getElementById('pFill').classList.add('go');
+    document.querySelectorAll('.p-step').forEach((s,i) => {
+      setTimeout(()=>s.classList.add('lit'), i*280);
+    });
+    po.disconnect();
+  }
+}, { threshold: 0.3 });
+po.observe(document.getElementById('pGrid'));
+
+/* ─── TICKER BUILD ─── */
+const items = [
+  'Website Development','System Development','Graphic Design',
+  'AI Platform','Web Hosting','Domain Registration',
+  'WhatsApp Support','TZS Pricing','M-Pesa Payment','Digital Marketing'
+];
+const track = document.getElementById('tickerTrack');
+// Duplicate for seamless loop
+[...items,...items].forEach(txt => {
+  const d = document.createElement('div');
+  d.className = 'ticker-item';
+  d.innerHTML = `<i class="fa-solid fa-circle-small fa-xs"></i>${txt}`;
+  track.appendChild(d);
+});
+
+/* ─── SMOOTH SCROLL ─── */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if(t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); }
+  });
+});
+
+/* ─── TILT ON SERVICE CARDS ─── */
+document.querySelectorAll('.sv-card,.pr-card').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width  - .5;
+    const y = (e.clientY - r.top)  / r.height - .5;
+    card.style.transform = `translateY(-8px) rotateX(${-y*6}deg) rotateY(${x*6}deg)`;
+  });
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = '';
+  });
+});
+/* ─── LIGHTBOX ─── */
+const overlay  = document.getElementById('lbOverlay');
+const viewer   = document.getElementById('lbViewer');
+const thumbBar = document.getElementById('lbThumbs');
+const dotsEl   = document.getElementById('lbDots');
+const prevBtn  = document.getElementById('lbPrev');
+const nextBtn  = document.getElementById('lbNext');
+let imgs=[], colors=[], cur=0;
+
+function lbColorClass(c){
+  return({'t-blue':'#c7d9ff','t-orange':'#ffd8c0','t-green':'#c0f0d4',
+          't-purple':'#dfc0ff','t-navy':'#c0c8f0','t-teal':'#b0e8e8'})[c]||'#222';
+}
+
+function lbGo(idx){
+  const slides = viewer.querySelectorAll('.lb-img');
+  const dots   = dotsEl.querySelectorAll('.lb-dot');
+  const thumbs = thumbBar.querySelectorAll('.lb-thumb');
+
+  // exit current
+  if(slides[cur]){
+    slides[cur].classList.remove('active');
+    slides[cur].classList.add(idx > cur ? 'exit-left' : 'exit-right');
+    setTimeout(()=> slides[cur]?.classList.remove('exit-left','exit-right'), 400);
+  }
+
+  cur = (idx + imgs.length) % imgs.length;
+
+  slides[cur]?.classList.add('active');
+  dots.forEach((d,i)  => d.classList.toggle('active', i===cur));
+  thumbs.forEach((t,i)=> t.classList.toggle('active', i===cur));
+  thumbs[cur]?.scrollIntoView({behavior:'smooth', block:'nearest', inline:'center'});
+  document.getElementById('lbCounter').textContent = `${cur+1} / ${imgs.length}`;
+
+  prevBtn.disabled = false;
+  nextBtn.disabled = false;
+}
+
+function lbOpen(card){
+  imgs   = JSON.parse(card.dataset.imgs);
+  colors = JSON.parse(card.dataset.colors);
+  cur    = 0;
+
+  // build slides
+  viewer.querySelectorAll('.lb-img').forEach(e=>e.remove());
+  dotsEl.innerHTML = '';
+  thumbBar.innerHTML = '';
+
+  imgs.forEach((em, i) => {
+    // slide
+    const slide = document.createElement('div');
+    slide.className = 'lb-img' + (i===0?' active':'');
+    slide.style.background = `linear-gradient(135deg, ${lbColorClass(colors[i])}, ${lbColorClass(colors[i])}aa)`;
+    slide.textContent = em;
+    viewer.insertBefore(slide, prevBtn);
+
+    // dot
+    const dot = document.createElement('div');
+    dot.className = 'lb-dot' + (i===0?' active':'');
+    dot.onclick = ()=> lbGo(i);
+    dotsEl.appendChild(dot);
+
+    // thumb
+    const th = document.createElement('div');
+    th.className = 'lb-thumb' + (i===0?' active':'');
+    th.style.background = lbColorClass(colors[i]);
+    th.textContent = em;
+    th.onclick = ()=> lbGo(i);
+    thumbBar.appendChild(th);
+  });
+
+  document.getElementById('lbType').textContent  = card.dataset.type;
+  document.getElementById('lbTitle').textContent = card.dataset.title;
+  document.getElementById('lbDesc').textContent  = card.dataset.desc;
+  document.getElementById('lbCounter').textContent = `1 / ${imgs.length}`;
+  document.getElementById('lbCta').href =
+    `https://wa.me/255678665780?text=I'm interested in a project like: ${card.dataset.title}`;
+
+  overlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function lbClose(){
+  overlay.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// bind portfolio cards
+document.querySelectorAll('.port-card').forEach(card => {
+  card.addEventListener('click', ()=> lbOpen(card));
+});
+
+prevBtn.addEventListener('click', e => { e.stopPropagation(); lbGo(cur-1); });
+nextBtn.addEventListener('click', e => { e.stopPropagation(); lbGo(cur+1); });
+document.getElementById('lbClose').addEventListener('click', lbClose);
+overlay.addEventListener('click', e => { if(e.target===overlay) lbClose(); });
+
+// keyboard nav
+document.addEventListener('keydown', e => {
+  if(!overlay.classList.contains('open')) return;
+  if(e.key==='ArrowLeft')  lbGo(cur-1);
+  if(e.key==='ArrowRight') lbGo(cur+1);
+  if(e.key==='Escape')     lbClose();
+});
+</script>
+
+</body>
+</html>
